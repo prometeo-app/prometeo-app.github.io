@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Prometeo — Ecosistema P2P</title>
+  <link>https://prometeo-app.github.io/</link>
+  <description>Prometeo es el ecosistema P2P privado: chat de texto cifrado punto a punto, versiones de proyecto compartidas y entorno de desarrollo integrado con Hefesto.</description>
+  <language>es-AR</language>
+  <atom:link href="https://prometeo-app.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+  <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <generator>Prometeo</generator>
+  <item>
+    <title>Qué es Prometeo</title>
+    <link>https://prometeo-app.github.io/#arquitectura</link>
+    <guid isPermaLink="true">https://prometeo-app.github.io/#arquitectura</guid>
+    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ecosistema P2P para equipos técnicos: chat de solo texto, sin almacenamiento central de conversaciones y con la malla como transporte.</description>
+  </item>
+  <item>
+    <title>Para qué sirve Hefesto</title>
+    <link>https://prometeo-app.github.io/#herramientas</link>
+    <guid isPermaLink="true">https://prometeo-app.github.io/#herramientas</guid>
+    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Editor, terminal, agentes y Git sobre tu propia carpeta, con colaboración P2P y el chat como puerta de entrada.</description>
+  </item>
+  <item>
+    <title>Iris está bloqueada temporalmente</title>
+    <link>https://prometeo-app.github.io/#iris</link>
+    <guid isPermaLink="true">https://prometeo-app.github.io/#iris</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Las versiones y los espacios se usan desde Hefesto mientras Iris permanece bloqueada.</description>
+  </item>
+  <item>
+    <title>Ventajas de Prometeo</title>
+    <link>https://prometeo-app.github.io/#ventajas</link>
+    <guid isPermaLink="true">https://prometeo-app.github.io/#ventajas</guid>
+    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Privacidad de extremo a extremo, atajos de Hefesto y versiones del proyecto compartidas por el canal P2P.</description>
+  </item>
+  <item>
+    <title>Hefesto — IDE P2P</title>
+    <link>https://hefesto-app.web.app/</link>
+    <guid isPermaLink="true">https://hefesto-app.web.app/</guid>
+    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Probá Hefesto en el navegador o descargá la app de escritorio con terminal, carpetas locales y agentes.</description>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prometeo-app.github.io/sitemap.xml
