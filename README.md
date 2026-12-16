@@ -4,7 +4,7 @@
 
 **Prometeo** es un ecosistema peer-to-peer (P2P) enfocado en la privacidad real y el desarrollo colaborativo sin depender de servidores centrales para almacenar mensajes o código.
 
-🌐 **Prueba la versión beta aquí:** [https://prometeo-app.web.app](https://prometeo-app.github.io)
+🌐 **Prueba la versión beta aquí:** [https://prometeo-app.github.io](https://prometeo-app.github.io)
 
 ## Componentes principales
 
