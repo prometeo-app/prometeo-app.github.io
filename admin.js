@@ -21,7 +21,7 @@
     limite: 3000,
     iteraciones: 210000,
     sal: 'GtoYlulbDpHNaWfm6xF+gQ==',
-    hash: '5pDDpDwRh5Gen262Ao3qIRCXyEaQMzWixjj+ltGnBNA=',
+    hash: 'APQYPrMIyznFbNQU1ChHZ7KTA6SLus41DSUt4sjvua0=',
     sesionMin: 30
   };
 
